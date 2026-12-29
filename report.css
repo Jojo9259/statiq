@@ -56,3 +56,16 @@
  #report .rbox:has(svg){margin:.6em 0}
  #report .rbox svg[aria-label^="Freischnitt links"]{max-height:21mm}
 }
+
+#report .result-block{display:block}
+#report .result-block td,#report .result-block th{font-variant-numeric:tabular-nums}
+#report .result-block tr:nth-child(even) td{background:#f8fafc}
+@media print{
+ #report .result-block:has(tbody tr:nth-child(-n+6)):not(:has(tbody tr:nth-child(7))){break-inside:avoid}
+ #report .result-block .rbox{break-after:avoid}
+ #report .result-block table{margin-top:.55em}
+ #report .result-block svg{max-height:91mm}
+ #report h2,#report h3,#report h4{break-after:avoid-page}
+ #report .req{orphans:3;widows:3}
+ #report .edge{break-before:avoid-page}
+}

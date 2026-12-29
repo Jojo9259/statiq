@@ -1,4 +1,4 @@
-const key='e72a91a54b25c2b2b9a7',files=["./", "./index.html", "./style.css", "./report.css", "./app.webmanifest", "./apple-touch-icon.png", "./icon.svg", "./offline.html", "./app.js", "./worker.js"]
+const key='53279e1269c1a17aeae2',files=["./", "./index.html", "./style.css", "./report.css", "./app.webmanifest", "./apple-touch-icon.png", "./icon.svg", "./offline.html", "./app.js", "./worker.js"]
 const prefix='statiq-cache:'+self.registration.scope+':'
 const cacheName=prefix+key
 self.oninstall=e=>e.waitUntil((async()=>{
