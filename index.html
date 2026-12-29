@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Statiq</title><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="app.webmanifest"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="report.css"></head>
+<body>
+<div id="app">
+<header>
+<button id="project" title="Projekte"><img src="icon.svg"><strong>Statiq</strong></button>
+<button id="name"></button>
+<nav id="tabs"></nav>
+<div class="tools" id="actions"></div>
+</header>
+<main id="stage">
+<svg id="scene" xmlns="http://www.w3.org/2000/svg"></svg><canvas id="pen"></canvas>
+<section id="palette" class="float"></section>
+<div id="history" class="float tools"></div>
+<aside id="panel" class="float"></aside>
+<button id="toggle" class="float"></button>
+<div id="bottom" class="float tools"></div>
+<div id="zoom" class="float tools"></div>
+<div id="hint"></div><div id="toast" role="status"></div><div id="suggest" class="float"></div>
+</main>
+<footer><button id="status"></button><span id="counts"></span><span id="saved"></span><span>kN · m</span></footer>
+</div>
+<dialog id="modal"></dialog><input hidden type="file" accept=".json,.statiq" id="file">
+<section id="paper" hidden><div id="paperHead" class="tools"></div><article id="report"></article></section>
+<script type="module" src="app.js"></script></body></html>

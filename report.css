@@ -1,0 +1,58 @@
+﻿#report {
+  color-scheme:light; background:white; color:#203043; min-width:0;
+  font: normal 14px/1.48 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align:left; font-variant-numeric:tabular-nums; overflow-wrap:anywhere; user-select:text;
+  print-color-adjust:exact; -webkit-print-color-adjust:exact;
+}
+#report .rhead {display:flex;align-items:center;justify-content:space-between;font-size:.73em;letter-spacing:.13em;border-bottom:2px solid #203043;padding-bottom:1em}
+#report .rhead b {font-weight:800;font-size:1.55em}
+#report h1,#report h2,#report h3,#report h4 {color:#203043;letter-spacing:-.02em;line-height:1.25;break-after:avoid;margin:1.25em 0 .45em}
+#report h1 {font-size:2.1em;margin-top:.7em}
+#report h2 {font-size:1.35em;padding-top:.7em;border-top:1px solid #aeb8c7}
+#report h3 {font-size:1.2em}
+#report h4 {font-size:1em}
+#report p,#report small {color:#4d5c6e;margin:.35em 0 .9em}
+#report table {display:table;width:100%;border-collapse:collapse;font-size:.89em;margin:1em auto 1.4em}
+#report th,#report td {text-align:right;padding:.45em .55em;border-bottom:1px solid #dde4ee;color:#223346;white-space:normal}
+#report th {background:#edf1f7;font-weight:600}
+#report th:first-child,#report td:first-child {text-align:left}
+#report tr,#report .rbox,#report .req {break-inside:avoid}
+#report .req {font:1.1em/1.45 "Cambria Math",Cambria,Georgia,serif;padding:.22em 0}
+#report .rbox {margin:.75em 0;padding:.85em;border:1px solid #dae1eb;border-radius:8px}
+#report .rbox h4 {margin:0 0 .4em}
+#report svg {width:100%;height:auto;max-height:105mm;display:block;margin:auto;overflow:visible}
+#report .rfoot {border-top:1px solid #aeb8c7;padding-top:1em;font-size:.84em}
+@media screen and (max-width:560px) {
+ #report {font-size:11px}
+ #report th,#report td {padding:.4em .14em}
+}
+@media print {
+ @page {size:A4 portrait;margin:16mm 15mm 18mm;
+   @bottom-right {content:"Statiq     /     " counter(page) "    ·    " counter(pages);font:9pt sans-serif;color:#506178}
+ }
+ #report {font-size:10pt!important;overflow:visible!important;max-height:none!important;margin:0!important;padding:0!important;width:100%!important}
+ #report p {orphans:3;widows:3}
+ #report thead {display:table-header-group}
+}
+#report h3{text-transform:none}#report .rfoot{break-before:avoid}
+@media print{
+ #report table{margin:.65em auto .75em}
+ #report th,#report td{padding:.37em .5em}
+ #report .rbox{margin:.55em 0;padding:.65em}
+ #report .req{padding:.15em 0}
+ #report table:has(+.rfoot){break-after:avoid}
+ #report h3,#report h4{margin-top:.95em}
+}
+
+#report .edge{font-size:.92em;margin:.2em 0 .45em}
+#report .law{display:inline-block;min-width:10.1em;color:#435469;font-size:.88em}
+#report sub{font-size:.76em;line-height:0}
+#report .rbox{background:#fff}
+#report .rbox h4{font-weight:650}
+#report .req{line-height:1.55}
+@media print{
+ #report table:has(tbody tr:nth-child(-n+6)):not(:has(tbody tr:nth-child(7))){break-inside:avoid}
+ #report .rbox:has(svg)+table{break-before:avoid}
+ #report .rbox:has(svg){margin:.6em 0}
+ #report .rbox svg[aria-label^="Freischnitt links"]{max-height:21mm}
+}
