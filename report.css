@@ -58,6 +58,13 @@
 }
 
 #report .result-block{display:block}
+#report .reaction-step table {margin:.45em 0}
+#report .reaction-step th,#report .reaction-step td {padding:.35em .3em}
+#report .reaction-step .req {font-size:1.04em}
+@media print {
+ #report .reaction-step:has(tbody tr:nth-child(16)) {break-inside:auto}
+ #report .reaction-step h4 {break-after:avoid-page}
+}
 #report .result-block td,#report .result-block th{font-variant-numeric:tabular-nums}
 #report .result-block tr:nth-child(even) td{background:#f8fafc}
 @media print{

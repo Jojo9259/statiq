@@ -174,3 +174,5 @@ dialog.study{width:min(690px,96vw);padding:17px 23px 20px;max-height:93dvh;overs
 .examples button:hover{background:var(--tint)}
 .examples .icon{flex-shrink:0}
 #modal:has(.examples){height:min(675px,88dvh)}
+
+.finding{background:var(--soft);border-radius:14px;padding:14px;margin-top:12px;font-size:14px}.finding p{line-height:1.45}.finding button{min-height:44px;flex:1}
