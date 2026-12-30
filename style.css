@@ -119,3 +119,58 @@ dialog{width:min(440px,94vw);padding:22px;max-height:88dvh}dialog::backdrop{back
 #offlineInfo{min-height:26px;padding:3px 6px;font-size:12px;color:var(--accent);white-space:nowrap}
 @media(max-width:930px){#counts{display:none}}
 @media(max-width:580px){#offlineInfo{font-size:10px}footer>span:last-child{display:none}}
+
+.moreResults,.loadShapes{display:grid;gap:6px;margin:9px 0}
+.moreResults button{background:var(--tint);color:var(--accent);min-height:42px!important}
+.loadShapes{grid-template-columns:repeat(4,1fr)}
+.loadShapes button{flex-direction:column;font-size:11px;gap:4px;padding:7px 2px;background:var(--soft)}
+#comboList .row{padding:5px;border-bottom:1px solid var(--border);flex-wrap:wrap}
+#comboList .wide{flex:1;overflow-wrap:anywhere;white-space:normal}
+#comboList small{width:100%;padding-left:9px}
+#comboError,#effectError{color:var(--M)}
+dialog.study{width:min(690px,96vw);padding:17px 23px 20px;max-height:93dvh;overscroll-behavior:contain}
+.study h2{margin:0;font-size:21px}
+.study h3{margin:12px 0 4px;letter-spacing:.03em}
+.study button{background:var(--soft);min-height:40px;font-size:13px}
+.study button.on,.study button:hover{color:var(--accent);background:var(--tint)}
+.studyFields,.studyCases,#studyExtrema{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 12px}
+.study input,.study select{font-size:15px;margin-top:3px;min-height:40px}
+.study .row{margin:6px 0}
+.study details{padding:10px 12px;background:var(--soft);border-radius:11px;margin:10px 0;max-height:185px;overflow:auto}
+.study summary{font-size:13px;color:var(--accent);cursor:pointer;font-weight:600}
+.studyCases label{display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}
+.studyCases input{margin:0;flex-shrink:0}
+#route,#studyValues{font-size:14px;line-height:1.55;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#route{color:var(--accent);font-weight:600}
+.studyPlot{width:100%;display:block}
+.studyPlot text{font:12px system-ui;fill:currentColor;text-anchor:middle}
+#studyExtrema button{display:flex;flex-direction:column;gap:3px;padding:10px;white-space:normal;overflow-wrap:anywhere;font-weight:450}
+#studyExtrema strong{font-size:18px;color:var(--measure)}
+#studyValues{padding:8px 12px;border-left:3px solid var(--measure);background:var(--soft);margin:7px 0 10px}
+#analysisOutput{font-size:14px;--measure:var(--accent)}
+.study [data-study=pdf]{justify-content:center;color:var(--accent)}
+#report #studyExtrema button,#report #studyValues{background:#f4f7fa;color:#17283c}
+#report #studyExtrema small{color:#4d5c6e}
+@media(max-width:540px){
+ dialog.study{padding:10px 13px}
+ .study h2{font-size:17px}
+ .studyFields,.studyCases,#studyExtrema{gap:5px}
+ .study button{font-size:12px}
+ .studyPlot text{font-size:15px}
+ #studyExtrema strong{font-size:15px}
+}
+
+#routeSketch{display:block;width:100%;margin:auto;max-height:118px}
+.study h3{font-size:14px;text-transform:none;letter-spacing:0}
+.study #analysisOutput p{margin:4px 0}
+.study #analysisOutput .row{margin:2px 0}
+.study #analysisOutput .studyPlot{max-height:198px}
+.study #analysisOutput{font-variant-numeric:tabular-nums}
+.study #analysisOutput #studyExtrema button{padding:7px}
+.study #analysisOutput #studyValues{font-size:13px}
+
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.examples button{white-space:normal;text-align:left;background:var(--soft);min-height:44px}
+.examples button:hover{background:var(--tint)}
+.examples .icon{flex-shrink:0}
+#modal:has(.examples){height:min(675px,88dvh)}
