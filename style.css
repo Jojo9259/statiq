@@ -176,3 +176,18 @@ dialog.study{width:min(690px,96vw);padding:17px 23px 20px;max-height:93dvh;overs
 #modal:has(.examples){height:min(675px,88dvh)}
 
 .finding{background:var(--soft);border-radius:14px;padding:14px;margin-top:12px;font-size:14px}.finding p{line-height:1.45}.finding button{min-height:44px;flex:1}
+
+dialog.profileDialog{width:min(510px,96vw);max-height:94dvh;padding:16px}
+.profileDialog .row{margin:6px 0}
+.profileDialog select,.profileDialog input[type=number]{font-size:16px;min-height:42px}
+.profileDialog button{min-height:42px}
+.profileTabs,.profileProps{display:flex;gap:4px;padding:4px;background:var(--soft);border-radius:13px;margin:10px 0}
+.profileTabs button{flex:1;padding:4px;font-size:13px}
+.profileTabs button.on{background:var(--card);color:var(--accent);box-shadow:0 1px 5px #18252b16}
+.profileReview{display:grid;grid-template-columns:46% 54%;align-items:center;margin-top:8px}
+.profileReview div div{display:flex;justify-content:space-between;font-size:13px;border-bottom:1px solid var(--border);padding:5px 0}
+.profileProps div{flex:1;font-size:12px;color:var(--muted);padding:5px}
+.profileProps b{display:block;color:var(--fg);margin-top:5px;overflow-wrap:anywhere}
+#stressProbe{padding:10px 0;font-size:14px}
+#panel [data-a=profileEdit]{white-space:normal;text-align:left}
+@media(max-width:420px){dialog.profileDialog{padding:11px}.profileTabs button,.profileReview div div{font-size:12px}.profileReview{grid-template-columns:42% 58%}}

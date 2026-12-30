@@ -76,3 +76,10 @@
  #report .req{orphans:3;widows:3}
  #report .edge{break-before:avoid-page}
 }
+
+#report .sectionStress{break-inside:avoid;padding:0 0 1em}#report .sectionStress svg{margin:0;max-height:47mm}
+
+#report .geometrySteps{display:flex;align-items:center;gap:14px;--accent:#087c72;--muted:#607187;--fg:#203043;--M:#d63646}
+#report .geometrySteps svg{flex:0 0 29%;min-width:0}
+#report .geometrySteps>div{min-width:0}
+@media screen and (max-width:540px){#report .geometrySteps{display:block}}
